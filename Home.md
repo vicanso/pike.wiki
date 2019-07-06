@@ -50,3 +50,11 @@ Running 1m test @ http://127.0.0.1:3005/chapters
 Requests/sec:  51480.91
 Transfer/sec:    108.63MB
 ```
+
+![](https://raw.githubusercontent.com/vicanso/pike/master/assets/basic-config.png)
+
+![](https://raw.githubusercontent.com/vicanso/pike/master/assets/directors.png)
+
+![](https://raw.githubusercontent.com/vicanso/pike/master/assets/edit-director.png)
+
+![](https://raw.githubusercontent.com/vicanso/pike/master/assets/caches.png)
